@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="vishalmadargaon's GitHub profile" src="dark_mode.svg" />
+</picture>
+
 # 💫 About Me:
 #About Me 👋<br><br>I am a Software Engineer and B.E. Computer Science graduate who loves building intelligent, user-first applications. My core focus right now is bridging the gap between mobile development and Generative AI to create smarter digital experiences. <br><br>Here is a quick look at what I do:<br>- 💻 **Currently: Working as a Software Engineering Intern at Mind Matrix, integrating Gen-AI capabilities into Android and web ecosystems.<br>- 🚀 **Building:  Full-stack and AI-vision projects like KisanLink, HireLens, and InsightLens using React, Django, Kotlin, and Gemini APIs.<br>- ⚙️ **Tech Focus:** Clean code, seamless UI/UX (Tailwind, Glassmorphism), and backend automation.<br>- ⚽ **Off-Screen:** When I step away from the IDE, you can find me organizing local football tournaments, playing cricket, or hitting the gym.
 
