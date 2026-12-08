@@ -38,12 +38,9 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=vishalmadargaon&show_icons=true&hide_border=true&bg_color=0d1117&title_color=55ff55&icon_color=55ff55&text_color=c9d1d9&ring_color=55ff55&count_private=true&include_all_commits=true" alt="stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalmadargaon&layout=compact&hide_border=true&bg_color=0d1117&title_color=55ff55&text_color=c9d1d9&langs_count=8" alt="top languages" />
+<img src="assets/stats.svg" width="100%" alt="Player stats" />
 
-<img src="https://streak-stats.demolab.com?user=vishalmadargaon&theme=dark&hide_border=true&background=0D1117&ring=55FF55&fire=55FF55&currStreakLabel=55FF55&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishalmadargaon&bg_color=0d1117&color=55ff55&line=55ff55&point=ffffff&area=true&area_color=1b5e20&hide_border=true&radius=8" width="100%" alt="contribution graph" />
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
 
